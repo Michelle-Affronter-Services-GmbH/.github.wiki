@@ -1,4 +1,4 @@
-![alt](https://raw.githubusercontent.com/OWNER/REPO/main/.github/assets/michelle-sandra-affronter-ii.jpg)
+![alt](https://github.com/Michelle-Affronter-Services-GmbH/.github/blob/main/assets/michelle-sandra-affronter-ii.jpg)
 
 **Michelle-Sandra Affronter II**  
 Founder & Creator · Affronter Cloud AI-Ecosystem
