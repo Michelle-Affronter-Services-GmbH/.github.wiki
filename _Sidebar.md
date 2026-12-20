@@ -1,58 +1,67 @@
+<img src="DEINE_RAW_BILD_URL" alt="Porträt von Michelle-Sandra Affronter II" width="144" height="144">
+
+**Michelle-Sandra Affronter II**  
+Founder & Creator · Affronter Cloud AI-Ecosystem
+
+Ich entwickle digitale Wissensplattformen, die Parfümerie, Kosmetik und KI verbinden. Das Affronter Fragrance Wiki macht dieses Wissen zugänglich. Computing Planet Mars ist die langfristige Vision dahinter.
+
+---
+
 ## 🔴 AFFRONTER FRAGRANCE WIKI
 
 **Mars Cosmetics and Perfumes**
 
-[![Wiki-Startseite][badge-home]](Home)
+[![Wiki-Startseite][badge-home]][wiki-home]
 
 ---
 
 ### 🌹 FRAGRANCE KNOWLEDGE
 
-[![Duftnoten-Lexikon][badge-lexikon]](Duftnoten-Lexikon)
+[![Duftnoten-Lexikon][badge-lexikon]][wiki-lexikon]
 
-[![Parfumkonzentrationen][badge-konzentrationen]](Parfumkonzentrationen)
+[![Parfumkonzentrationen][badge-konzentrationen]][wiki-konzentrationen]
 
 ### 🌸 DUFTFAMILIEN
 
-[![Zitrische Duftnoten][badge-zitrisch]](Duftnoten-Lexikon#zitrische-duftnoten)
+[![Zitrische Duftnoten][badge-zitrisch]][wiki-zitrisch]
 
-[![Florale Duftnoten][badge-floral]](Duftnoten-Lexikon#florale-duftnoten)
+[![Florale Duftnoten][badge-floral]][wiki-floral]
 
-[![Holzige Duftnoten][badge-holzig]](Duftnoten-Lexikon#holzige-duftnoten)
+[![Holzige Duftnoten][badge-holzig]][wiki-holzig]
 
-[![Aromatische Duftnoten][badge-aromatisch]](Duftnoten-Lexikon#aromatische-duftnoten)
+[![Aromatische Duftnoten][badge-aromatisch]][wiki-aromatisch]
 
-[![Gourmand-Duftnoten][badge-gourmand]](Duftnoten-Lexikon#gourmand-duftnoten)
+[![Gourmand-Duftnoten][badge-gourmand]][wiki-gourmand]
 
-[![Amber und warme Akkorde][badge-amber]](Duftnoten-Lexikon#amber-und-warme-akkorde)
+[![Amber und warme Akkorde][badge-amber]][wiki-amber]
 
 ### 💧 PARFUMKONZENTRATIONEN
 
-[![Eau de Cologne][badge-edc]](Parfumkonzentrationen)
+[![Eau de Cologne][badge-edc]][wiki-konzentrationen]
 
-[![Eau de Toilette][badge-edt]](Parfumkonzentrationen)
+[![Eau de Toilette][badge-edt]][wiki-konzentrationen]
 
-[![Eau de Parfum][badge-edp]](Parfumkonzentrationen)
+[![Eau de Parfum][badge-edp]][wiki-konzentrationen]
 
-[![Extrait de Parfum][badge-extrait]](Parfumkonzentrationen)
+[![Extrait de Parfum][badge-extrait]][wiki-konzentrationen]
 
 ---
 
 ### 🧴 COSMETICS INTELLIGENCE
 
-[![GIGI-Preisvergleich][badge-gigi]](GIGI-Preisvergleich)
+[![GIGI-Preisvergleich][badge-gigi]][wiki-gigi]
 
 ---
 
 ### 🚀 AFFRONTER ECOSYSTEM
 
-[![Affronter Company][badge-company]](https://affronter-group.com)
+[![Affronter Company][badge-company]][site-company]
 
 ![Affronter GmbH][badge-gmbh]
 
-[![Hitozon Commerce][badge-hitozon]](https://hitozon.com)
+[![Hitozon Commerce][badge-hitozon]][site-hitozon]
 
-[![CMS Blogger][badge-cms]](https://cms-blogger.de)
+[![CMS Blogger][badge-cms]][site-cms]
 
 ### 🪐 COMPUTING PLANET MARS
 
@@ -79,11 +88,19 @@
 
 ![MCP Ready][badge-mcp]
 
----
-
-**Founder & Creator**  
-Michelle-Sandra Affronter II  
-Affronter Cloud AI-Ecosystem
+[wiki-home]: Home
+[wiki-lexikon]: Duftnoten-Lexikon
+[wiki-konzentrationen]: Parfumkonzentrationen
+[wiki-zitrisch]: Duftnoten-Lexikon#zitrische-duftnoten
+[wiki-floral]: Duftnoten-Lexikon#florale-duftnoten
+[wiki-holzig]: Duftnoten-Lexikon#holzige-duftnoten
+[wiki-aromatisch]: Duftnoten-Lexikon#aromatische-duftnoten
+[wiki-gourmand]: Duftnoten-Lexikon#gourmand-duftnoten
+[wiki-amber]: Duftnoten-Lexikon#amber-und-warme-akkorde
+[wiki-gigi]: GIGI-Preisvergleich
+[site-company]: https://affronter-group.com
+[site-hitozon]: https://hitozon.com
+[site-cms]: https://cms-blogger.de
 
 [badge-home]: https://img.shields.io/badge/WIKI-HOME-B22222?style=for-the-badge
 [badge-lexikon]: https://img.shields.io/badge/DUFTNOTEN-LEXIKON-8A2BE2?style=flat
