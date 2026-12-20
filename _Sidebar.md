@@ -1,4 +1,4 @@
-<img src="DEINE_RAW_BILD_URL" alt="Porträt von Michelle-Sandra Affronter II" width="144" height="144">
+<img src="https://raw.githubusercontent.com/OWNER/REPO/main/assets/michelle-sandra-affronter-ii.jpg" alt="Porträt von Michelle-Sandra Affronter II" width="144" height="144">
 
 **Michelle-Sandra Affronter II**  
 Founder & Creator · Affronter Cloud AI-Ecosystem
