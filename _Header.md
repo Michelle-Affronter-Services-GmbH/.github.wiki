@@ -1,5 +1,3 @@
-<div align="center">
-
 # 🔴 AFFRONTER FRAGRANCE WIKI
 
 ### 🌌 The Fragrance Knowledge Universe
@@ -39,5 +37,3 @@ https://img.shields.io/badge/WIKI-FOUNDATION_RELEASE-DAA520?style=flat-square](H
 **Explore Fragrance. Discover Knowledge. Connect Worlds.**
 
 🌍 Earth · 🔴 Mars · 🌌 Beyond
-
-</div>
