@@ -1,5 +1,3 @@
-<div align="center">
-
 # 🌹 AFFRONTER FRAGRANCE WIKI
 
 ## The Fragrance Knowledge Universe
@@ -8,27 +6,21 @@
 
 **Discover the Science, Art and Future of Fragrance**
 
-https://img.shields.io/badge/EXPLORE-DUFTNOTEN-B22222?style=for-the-badge](Duftnoten-Lexikon)
-https://img.shields.io/badge/DISCOVER-PERFUME_GUIDE-8A2BE2?style=for-the-badge](Parfumkonzentrationen)
-https://img.shields.io/badge/COMPARE-GIGI_COSMETICS-DAA520?style=for-the-badge](GIGI-Preisvergleich)
-
-</div>
+[![Explore: Duftnoten](https://img.shields.io/badge/EXPLORE-DUFTNOTEN-B22222?style=for-the-badge)](Duftnoten-Lexikon)
+[![Discover: Perfume Guide](https://img.shields.io/badge/DISCOVER-PERFUME_GUIDE-8A2BE2?style=for-the-badge)](Parfumkonzentrationen)
+[![Compare: GIGI Cosmetics](https://img.shields.io/badge/COMPARE-GIGI_COSMETICS-DAA520?style=for-the-badge)](GIGI-Preisvergleich)
 
 ---
 
 ## 🌌 Willkommen im Affronter Fragrance Universe
 
-Das **Affronter Fragrance Wiki** ist ein wachsendes
-Wissensprojekt von:
+Das **Affronter Fragrance Wiki** ist ein wachsendes Wissensprojekt von:
 
 **Affronter II | Mars Cosmetics and Perfumes**
 
-Das Projekt verbindet klassische Parfümerie,
-moderne Kosmetikwissenschaft, künstliche Intelligenz
-und die langfristige Vision des Computing Planet Mars.
+Das Projekt verbindet klassische Parfümerie, moderne Kosmetikwissenschaft, künstliche Intelligenz und die langfristige Vision des Computing Planet Mars.
 
-Unser Ziel ist ein professionelles, wissenschaftlich
-orientiertes und digital vernetztes Wissensökosystem.
+Unser Ziel ist ein professionelles, wissenschaftlich orientiertes und digital vernetztes Wissensökosystem.
 
 ### Unsere vier Wissenssäulen
 
@@ -47,39 +39,33 @@ orientiertes und digital vernetztes Wissensökosystem.
 
 Frische, lebendige und häufig flüchtige Duftnoten.
 
-**Entdecken:**
-Bergamotte, Zitrone, Grapefruit, Mandarine und Neroli.
+**Entdecken:** Bergamotte, Zitrone, Grapefruit, Mandarine und Neroli.
 
-https://img.shields.io/badge/EXPLORE-CITRUS-DAA520?style=for-the-badge](Duftnoten-Lexikon)
+[![Explore: Citrus](https://img.shields.io/badge/EXPLORE-CITRUS-DAA520?style=for-the-badge)](Duftnoten-Lexikon)
 
 ### 🌺 Floral Universe
 
-Blumige Duftnoten gehören zu den wichtigsten
-Bausteinen der klassischen und modernen Parfümerie.
+Blumige Duftnoten gehören zu den wichtigsten Bausteinen der klassischen und modernen Parfümerie.
 
-**Entdecken:**
-Rose, Jasmin, Orangenblüte, Iris und Ylang-Ylang.
+**Entdecken:** Rose, Jasmin, Orangenblüte, Iris und Ylang-Ylang.
 
-https://img.shields.io/badge/EXPLORE-FLORAL-FF69B4?style=for-the-badge](Duftnoten-Lexikon)
+[![Explore: Floral](https://img.shields.io/badge/EXPLORE-FLORAL-FF69B4?style=for-the-badge)](Duftnoten-Lexikon)
 
 ### 🌲 Woody Universe
 
-Holzige Duftnoten verleihen vielen Kompositionen
-Tiefe, Struktur und einen lang anhaltenden Charakter.
+Holzige Duftnoten verleihen vielen Kompositionen Tiefe, Struktur und einen lang anhaltenden Charakter.
 
-**Entdecken:**
-Sandelholz, Zedernholz, Vetiver, Patchouli und Oud.
+**Entdecken:** Sandelholz, Zedernholz, Vetiver, Patchouli und Oud.
 
-https://img.shields.io/badge/EXPLORE-WOODY-228B22?style=for-the-badge](Duftnoten-Lexikon)
+[![Explore: Woody](https://img.shields.io/badge/EXPLORE-WOODY-228B22?style=for-the-badge)](Duftnoten-Lexikon)
 
 ### 🔥 Amber & Gourmand Universe
 
 Warme, harzige, süße und cremige Duftakkorde.
 
-**Entdecken:**
-Vanille, Benzoe, Labdanum, Tonkabohne und Praline.
+**Entdecken:** Vanille, Benzoe, Labdanum, Tonkabohne und Praline.
 
-https://img.shields.io/badge/EXPLORE-AMBER-B22222?style=for-the-badge](Duftnoten-Lexikon)
+[![Explore: Amber](https://img.shields.io/badge/EXPLORE-AMBER-B22222?style=for-the-badge)](Duftnoten-Lexikon)
 
 ---
 
@@ -92,14 +78,9 @@ https://img.shields.io/badge/EXPLORE-AMBER-B22222?style=for-the-badge](Duftnoten
 | Eau de Parfum | 15–20 % |
 | Extrait de Parfum | 20–40 % |
 
-Die Werte sind branchenübliche Orientierungsbereiche.
-Es gibt Überschneidungen zwischen den Kategorien.
+Die Werte sind branchenübliche Orientierungsbereiche. Es gibt Überschneidungen zwischen den Kategorien. Eine höhere Konzentration garantiert weder eine höhere Qualität noch automatisch eine stärkere Duftprojektion.
 
-Eine höhere Konzentration garantiert weder eine
-höhere Qualität noch automatisch eine stärkere
-Duftprojektion.
-
-https://img.shields.io/badge/LEARN-MORE-4169E1?style=for-the-badge](Parfumkonzentrationen)
+[![Learn more: Parfumkonzentrationen](https://img.shields.io/badge/LEARN-MORE-4169E1?style=for-the-badge)](Parfumkonzentrationen)
 
 ---
 
@@ -107,12 +88,9 @@ https://img.shields.io/badge/LEARN-MORE-4169E1?style=for-the-badge](Parfumkonzen
 
 ### GIGI Laboratories · Israel
 
-Unser Cosmetics-Bereich dokumentiert recherchierte
-Produktinformationen internationaler Kosmetikmarken.
+Unser Cosmetics-Bereich dokumentiert recherchierte Produktinformationen internationaler Kosmetikmarken.
 
-Erste Vergleichskategorie:
-
-**GIGI Laboratories**
+Erste Vergleichskategorie: **GIGI Laboratories**
 
 - Gesichtspflege
 - Seren
@@ -121,17 +99,15 @@ Erste Vergleichskategorie:
 - Internationale Preisvergleiche
 - Inhaltsstoffinformationen
 
-https://img.shields.io/badge/GIGI-PRICE_RESEARCH-FF69B4?style=for-the-badge](GIGI-Preisvergleich)
+[![GIGI: Preisrecherche](https://img.shields.io/badge/GIGI-PRICE_RESEARCH-FF69B4?style=for-the-badge)](GIGI-Preisvergleich)
 
 ---
 
-# 🔴 COMPUTING PLANET MARS
+## 🔴 COMPUTING PLANET MARS
 
-## The Digital Intelligence Vision
+### The Digital Intelligence Vision
 
-Computing Planet Mars ist die langfristige
-technologische Vision hinter dem
-Affronter Cloud AI-Ecosystem.
+Computing Planet Mars ist die langfristige technologische Vision hinter dem Affronter Cloud AI-Ecosystem.
 
 Der rote Planet symbolisiert:
 
@@ -144,8 +120,7 @@ Der rote Planet symbolisiert:
 
 ### 🪐 Mars Sol Dashboard
 
-Geplant ist ein modulares Dashboard mit
-24 interaktiven Magiccards.
+Geplant ist ein modulares Dashboard mit 24 interaktiven Magiccards.
 
 #### Planetary Intelligence
 
@@ -177,8 +152,7 @@ Geplante Weltzeit-Anzeigen:
 - Anzahl getesteter Connectoren
 - Anzahl geplanter Integrationen
 
-Alle produktiven Kennzahlen sollen aus
-echten Datenquellen stammen.
+Alle produktiven Kennzahlen sollen aus echten Datenquellen stammen.
 
 ---
 
@@ -213,51 +187,3 @@ Das Affronter-Ökosystem plant modulare Portale:
 - Responsive Portal Navigation
 
 ---
-
-## 🛡️ Our Engineering Philosophy
-
-**Security by Design**
-
-Sicherheit wird bereits bei der Architektur
-berücksichtigt.
-
-**Privacy by Design**
-
-Datenschutz und Datenminimierung sind
-grundlegende Entwicklungsprinzipien.
-
-**AI First**
-
-KI wird als integraler Bestandteil der
-zukünftigen Plattformarchitektur betrachtet.
-
-**Evidence First**
-
-Recherchierte Fakten, Entwicklungsziele
-und produktive Funktionen werden getrennt.
-
----
-
-## 👑 Founder & Vision
-
-**Michelle-Sandra Affronter II**
-
-Founder & Creator
-
-**Affronter II | AI-Development and Digital Services**
-
-**Affronter II | Mars Cosmetics and Perfumes**
-
-### Affronter Cloud AI-Ecosystem
-
-> From Fragrance Knowledge to Planetary Intelligence.
-
----
-
-**Wiki-Status:** Foundation Edition
-
-**Research Reference:** Dezember 2026
-
-**Language:** Deutsch
-
-**Format:** GitHub Flavored Markdown
